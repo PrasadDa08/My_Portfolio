@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Portfolio</title>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Apply the Inter font and set basic body styles */
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #111827; /* Corrected to match Tailwind's bg-gray-900 */
+        color: #f3f4f6; /* Tailwind's text-gray-100 equivalent */
+      }
+
+      /* Custom styles for sections and cards to match the original design */
+      .section-padding {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+      }
+      .bg-main-dark {
+        background-color: #111827; /* New class for the main background color */
+      }
+      .card-bg-dark {
+        background-color: #1f2937; /* Tailwind's bg-gray-800 equivalent */
+      }
+      .text-teal-400 {
+        color: #2dd4bf; /* Corrected to match Tailwind's text-teal-400 */
+      }
+      .bg-teal-500 {
+        background-color: #14b8a6; /* Tailwind's bg-teal-500 equivalent */
+      }
+      .btn-teal:hover {
+        background-color: #0d9488; /* Tailwind's bg-teal-600 equivalent */
+      }
+      .card-bg-light {
+        background-color: #374151; /* Tailwind's bg-gray-700 equivalent */
+      }
+      .btn-hover:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <header
+      class="min-vh-100 d-flex align-items-center justify-content-center bg-main-dark bg-cover bg-center"
+      style="
+        background-image: linear-gradient(
+            to bottom,
+            rgba(17, 24, 39, 0.8),
+            rgba(17, 24, 39, 1)
+          ),
+          url('images/generated-image.png');
+      "
+    >
+      <div class="text-center">
+        <!-- Profile Image - Replace with your own image -->
+        <img
+          src="https://placehold.co/150x150/f9fafb/6b7280?text=Profile"
+          alt="Your Name"
+          class="rounded-circle mx-auto shadow-lg border border-4 border-secondary"
+        />
+        <h1 class="display-3 fw-bold tracking-tight text-white mt-4">
+          Hi, I'm <span class="text-teal-400">Prasad N. Datir</span>
+        </h1>
+        <p class="lead text-gray-400 mx-auto mt-3" style="max-width: 50rem">
+          A passionate Full-Stack Developer creating beautiful and functional
+          web applications.
+        </p>
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4"
+        >
+          <!-- Call-to-action buttons -->
+          <a
+            href="#projects"
+            class="btn bg-teal-500 btn-teal text-white fw-bold py-3 px-5 rounded-pill shadow-lg transition duration-300 btn-hover"
+          >
+            View My Work
+          </a>
+          <a
+            href="#contact"
+            class="btn btn-secondary text-gray-200 fw-bold py-3 px-5 rounded-pill shadow-lg transition duration-300 btn-hover"
+          >
+            Get In Touch
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-main-dark">
+      <div class="container">
+        <div class="row align-items-center justify-items-center g-5">
+          <div class="col-lg-6 text-center m-auto text-lg-start">
+            <h2 class="h2 fw-bold text-teal-400 mb-3">About Me</h2>
+            <p class="lead text-gray-400">
+              I am a full-stack developer with a passion for building scalable
+              and robust applications. My expertise lies in both frontend and
+              backend technologies, allowing me to create seamless user
+              experiences from database to user interface. I enjoy solving
+              complex problems and am always eager to learn new technologies.
+            </p>
+            <p class="lead text-gray-400">
+              Over the past 5 years, I've worked on a variety of projects, from
+              small business websites to large-scale enterprise solutions. My
+              goal is to build clean, efficient, and maintainable code that
+              delivers real value.
+            </p>
+          </div>
+          <!-- Placeholder for an image in the about section -->
+          <div
+            class="col-lg-6 d-flex justify-content-center m-auto justify-content-xl-end"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2670&auto=format&fit=crop"
+              alt="A laptop with code on the screen, a coffee cup, and a notebook on a desk."
+              class="rounded-2 shadow-lg img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding card-bg-dark">
+      <div class="container">
+        <h2 class="text-center h2 fw-bold text-teal-400 mb-5">Skills</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Frontend Skills Card -->
+          <div class="col">
+            <div class="card card-bg-light shadow-lg p-4 h-100">
+              <h3 class="h4 fw-bold text-white">Frontend</h3>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >React</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Bootstrap</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >JavaScript (ES6+)</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >HTML5</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >CSS3</span
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Backend Skills Card -->
+          <div class="col">
+            <div class="card card-bg-light shadow-lg p-4 h-100">
+              <h3 class="h4 fw-bold text-white">Backend</h3>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Node.js</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Python</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Django</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >RESTful APIs</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Php</span
+                >
+              </div>
+            </div>
+          </div>
+          <!-- Databases & Tools Card -->
+          <div class="col">
+            <div class="card card-bg-light shadow-lg p-4 h-100">
+              <h3 class="h4 fw-bold text-white">Databases & Tools</h3>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >MongoDB</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >MySQL</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >Git</span
+                >
+                <span class="badge fs-6 card-bg-dark text-gray-200 p-3"
+                  >VS Code</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-main-dark">
+      <div class="container">
+        <h2 class="text-center h2 fw-bold text-teal-400 mb-5">My Projects</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Project Card 1 -->
+          <div class="col">
+            <div
+              class="card card-bg-light shadow-lg p-4 h-100 d-flex flex-column text-center"
+            >
+              <!-- Replace with your project image -->
+              <img
+                src="https://placehold.co/400x250/1f2937/6b7280?text=Project+1"
+                alt="Project 1"
+                class="rounded-3 shadow-sm img-fluid"
+              />
+              <h3 class="h5 fw-bold text-white mt-3">Project Title 1</h3>
+              <p class="text-gray-400 mt-2 flex-grow-1">
+                A brief description of your project. Mention the key
+                technologies used and the problem it solves.
+              </p>
+              <div class="d-flex justify-content-center gap-3 mt-3">
+                <a
+                  href="#"
+                  class="btn bg-teal-500 btn-teal text-white fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  Live Demo
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-secondary text-gray-200 fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Project Card 2 -->
+          <div class="col">
+            <div
+              class="card card-bg-light shadow-lg p-4 h-100 d-flex flex-column text-center"
+            >
+              <img
+                src="https://placehold.co/400x250/1f2937/6b7280?text=Project+2"
+                alt="Project 2"
+                class="rounded-3 shadow-sm img-fluid"
+              />
+              <h3 class="h5 fw-bold text-white mt-3">Project Title 2</h3>
+              <p class="text-gray-400 mt-2 flex-grow-1">
+                A brief description of your project. Mention the key
+                technologies used and the problem it solves.
+              </p>
+              <div class="d-flex justify-content-center gap-3 mt-3">
+                <a
+                  href="#"
+                  class="btn bg-teal-500 btn-teal text-white fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  Live Demo
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-secondary text-gray-200 fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Project Card 3 -->
+          <div class="col">
+            <div
+              class="card card-bg-light shadow-lg p-4 h-100 d-flex flex-column text-center"
+            >
+              <img
+                src="https://placehold.co/400x250/1f2937/6b7280?text=Project+3"
+                alt="Project 3"
+                class="rounded-3 shadow-sm img-fluid"
+              />
+              <h3 class="h5 fw-bold text-white mt-3">Project Title 3</h3>
+              <p class="text-gray-400 mt-2 flex-grow-1">
+                A brief description of your project. Mention the key
+                technologies used and the problem it solves.
+              </p>
+              <div class="d-flex justify-content-center gap-3 mt-3">
+                <a
+                  href="#"
+                  class="btn bg-teal-500 btn-teal text-white fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  Live Demo
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-secondary text-gray-200 fw-bold py-2 px-4 rounded-pill shadow-sm"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding card-bg-dark">
+      <div class="container">
+        <h2 class="text-center h2 fw-bold text-teal-400 mb-5">Contact Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="card card-bg-light shadow-lg p-5">
+              <p class="text-center text-gray-400">
+                Interested in working together or just want to say hi? Feel free
+                to reach out.
+              </p>
+              <form
+                action="mailto:your-email@example.com"
+                method="post"
+                enctype="text/plain"
+                class="mt-4"
+              >
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    class="form-control card-bg-dark text-white border-secondary"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    class="form-control card-bg-dark text-white border-secondary"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    name="message"
+                    rows="5"
+                    placeholder="Your Message"
+                    class="form-control card-bg-dark text-white border-secondary"
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn bg-teal-500 btn-teal text-white fw-bold py-3 px-5 rounded-pill shadow-lg w-100"
+                >
+                  Send Message
+                </button>
+              </form>
+              <div class="d-flex justify-content-center gap-3 mt-4">
+                <!-- Social Media Links -->
+                <a
+                  href="https://github.com/your-username"
+                  class="text-gray-400 hover-teal-400"
+                >
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.493.998.108-.776.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.465-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.004-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.771.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.196-6.086 8.196-11.385 0-6.627-5.373-12-12-12z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://linkedin.com/in/your-username"
+                  class="text-gray-400 hover-teal-400"
+                >
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.761s.784-1.76 1.75-1.76 1.75.79 1.75 1.76-.783 1.761-1.75 1.761zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-main-dark text-center text-secondary py-3">
+      <p>Designed and Developed by Your Name &copy; 2024</p>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
